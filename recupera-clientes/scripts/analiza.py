@@ -64,12 +64,19 @@ def leer_tablas(ruta):
     if ruta.lower().endswith((".xls", ".numbers", ".ods", ".pdf")):
         raise Problema("Ese formato no se puede leer directo. Ábrelo y guárdalo como .xlsx o .csv.")
     crudo = open(ruta, "rb").read()
-    for cod in ("utf-8-sig", "cp1252", "latin-1"):
+    codigos = ("utf-8-sig", "cp1252", "latin-1")
+    # Excel de Mac guarda "CSV (Macintosh)": un acento suyo entre letras se reconoce por estos bytes.
+    # Si hay acentos de Windows (0xC0 a 0xFF) no es de Mac. Un apóstrofo o un guion largo solos tampoco cuentan.
+    if not re.search(rb"[\xc0-\xff]", crudo) and re.search(
+            rb"[A-Za-z][\x87\x8e\x9c]|[aeiouAEIOU]\x96[aeiou]|[cdfrCDFR]\x92a|\x97n(?![a-z])", crudo):
+        codigos = ("utf-8-sig", "mac_roman")
+    for cod in codigos:
         try:
             texto = crudo.decode(cod)
             break
         except UnicodeDecodeError:
             continue
+    texto = texto.replace("\r\n", "\n").replace("\r", "\n")
     muestra = "\n".join(texto.splitlines()[:20])
     sep = max(",;\t|", key=muestra.count)
     return [("datos", list(csv.reader(io.StringIO(texto), delimiter=sep)))]
@@ -261,7 +268,8 @@ def analizar(a):
         nombres[clave][re.sub(r"\s+", " ", str(cli)).strip()] += 1
         ventas[clave].append((fecha, total, str(celda(f, "producto") or "").strip()))
     if not ventas:
-        raise Problema("Encontré las columnas, pero ninguna venta con fecha y nombre de cliente.")
+        raise Problema("Encontré las columnas, pero ninguna venta con fecha y nombre de cliente. "
+                       "Revisa que cada fecha traiga día, mes y año, por ejemplo 03/06/2026.")
 
     todas = [v[0] for vs in ventas.values() for v in vs]
     primera, ultima = min(todas), max(todas)

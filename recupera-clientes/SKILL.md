@@ -91,6 +91,6 @@ Cuida estas cosas, porque la persona va a actuar con lo que le digas:
 
 ## Cada mes
 
-Al terminar, dile que guarde el Excel, apunte a quién le escribió y el mes que entra suba sus ventas nuevas junto con ese Excel. Puede llamarla por su nombre o decir "revisa quién dejó de venir".
+Al terminar, dile que guarde el Excel, apunte a quién le escribió y el mes que entra suba sus ventas de los últimos seis meses, ya con las nuevas, junto con ese Excel. Puede llamarla por su nombre o decir "revisa quién dejó de venir".
 
 Cuando traiga los dos archivos, agrega `--anterior EXCEL_DEL_MES_PASADO`. El resultado trae `seguimiento`, con quién volvió y cuánto ha comprado. Empieza la respuesta por ahí, porque es lo que quiere saber. No digas que regresaron gracias al mensaje; di que regresaron después.
