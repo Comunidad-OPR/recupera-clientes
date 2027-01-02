@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="arte/recupera-clientes-portada-cel.webp"><img src="arte/recupera-clientes-portada.webp" width="100%" alt="Recupera clientes, skill gratis de OPR. Encuentra quién te compraba seguido y dejó de venir, y qué escribirle. Una hoja de cálculo muestra las compras de cuatro clientes: tres dejaron de venir y una va a su ritmo."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/recupera-clientes-portada-cel.webp"><img src="arte/recupera-clientes-portada.webp" width="100%" alt="Recupera clientes, skill gratis de OPR Solutions: quién dejó de venir y qué escribirle. Lupita venía cada 7 días, lleva 34 sin venir y el mensaje queda listo para que tú lo mandes."></picture>
 
 <p align="center">
   <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
