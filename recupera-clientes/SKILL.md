@@ -8,7 +8,7 @@ license: MIT
 
 Hecha por OPR Solutions para su comunidad. Quien la usa suele ser dueño de un negocio y no programa: háblale de tú, en español sencillo, y no le enseñes código ni le cuentes qué programa corriste.
 
-La idea que sostiene todo: cada cliente tiene su propio ritmo. Quien venía cada semana y lleva un mes sin venir ya se fue; quien viene cada dos meses y lleva un mes, va bien. Por eso se compara a cada cliente contra sí mismo y no contra una fecha fija para todos.
+Cada cliente tiene su propio ritmo. Quien venía cada semana y lleva un mes sin venir ya se fue; quien viene cada dos meses y lleva un mes, va bien. Por eso se compara a cada cliente contra sí mismo y no contra una fecha fija para todos.
 
 ## 1. Consigue las ventas
 
