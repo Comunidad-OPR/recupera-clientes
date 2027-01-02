@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/recupera-clientes-portada-cel.webp"><img src="arte/recupera-clientes-portada.webp" width="100%" alt="Recupera clientes, skill gratis de OPR. Encuentra quién te compraba seguido y dejó de venir, y qué escribirle. Una hoja de cálculo muestra las compras de cuatro clientes: tres dejaron de venir y una va a su ritmo."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/recupera-clientes/releases/latest/download/recupera-clientes.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
-  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usarla en ChatGPT"></a>
+  <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
+  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usar en ChatGPT"></a>
 </p>
 
-<p align="center">Para descargarla no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 Un cliente que deja de venir casi nunca te avisa, y como tú sigues atendiendo, cobrando y resolviendo lo de hoy, te das cuenta meses después. Le das tus ventas a esta skill y te dice quién fue.
 
@@ -31,7 +32,7 @@ Tus ventas necesitan tres datos: **fecha, cliente y total**. Sirve el Excel de t
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. Sube el ZIP y tus ventas a un chat nuevo y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/recupera-clientes/releases/latest/download/recupera-clientes.zip), súbelo y tus ventas a un chat nuevo y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. Dime quién dejó de comprarme.
