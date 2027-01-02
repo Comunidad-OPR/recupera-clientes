@@ -32,7 +32,7 @@ Tus ventas necesitan tres datos: **fecha, cliente y total**. Sirve el Excel de t
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/recupera-clientes/releases/latest/download/recupera-clientes.zip), súbelo y tus ventas a un chat nuevo y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/recupera-clientes/releases/latest/download/recupera-clientes.zip), súbelo a un chat nuevo junto con tus ventas y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. Dime quién dejó de comprarme.
