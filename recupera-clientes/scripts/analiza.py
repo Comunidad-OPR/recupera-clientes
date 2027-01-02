@@ -265,7 +265,10 @@ def analizar(a):
 
     todas = [v[0] for vs in ventas.values() for v in vs]
     primera, ultima = min(todas), max(todas)
-    hoy = date.fromisoformat(a.hoy) if a.hoy else ultima
+    try:
+        hoy = date.fromisoformat(a.hoy) if a.hoy else ultima
+    except ValueError:
+        raise Problema(f'No entendí la fecha "{a.hoy}". Escríbela como año-mes-día, así: {ultima.isoformat()}.')
     if hoy < ultima:
         raise Problema(f"Hay ventas del {ultima.isoformat()}, después de la fecha indicada. "
                        "Revisa la fecha o el orden de día y mes.")
@@ -478,7 +481,8 @@ def main():
         if a.excel:
             escribir_excel(r, msgs, a.excel)
     except (Problema, FileNotFoundError) as e:
-        print(json.dumps({"error": str(e)}, ensure_ascii=False))
+        texto = f"No encontré el archivo {e.filename}." if isinstance(e, FileNotFoundError) else str(e)
+        print(json.dumps({"error": texto}, ensure_ascii=False))
         return 1
     corto = {**r, "al_corriente": len(r["al_corriente"]), "pocas_compras": len(r["pocas_compras"])}
     if a.json:
